@@ -7,7 +7,7 @@
 ![Difficulty](https://img.shields.io/badge/Difficulty-5%20Easy%20%7C%209%20Medium%20%7C%206%20Hard-blue?style=flat-square)
 
 <p align="center">
-  <img src="cover.png" alt="Amazon E-Commerce Analytics — 20-Query SQL Deep Dive" width="100%">
+  <img src="Cover.png" alt="Amazon E-Commerce Analytics — 20-Query SQL Deep Dive" width="100%">
 </p>
 
 A 20-query SQL analytics project exploring Amazon Brazil's e-commerce operations — payments, sellers, products, fulfillment, and reviews — using a relational snapshot of ~100K orders. Every query is framed as a real business question, answered with MySQL, and closed out with a business insight.
